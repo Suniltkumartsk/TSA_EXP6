@@ -90,6 +90,7 @@ print(future_forecast)
 # Model performance metrics:
 # RMSE:
 <img width="306" height="42" alt="image" src="https://github.com/user-attachments/assets/bb046697-6fb1-4347-82ac-f265cafea401" />
+
 # Final prediction:
 <img width="934" height="593" alt="image" src="https://github.com/user-attachments/assets/8ad95c25-86cf-4e50-bf17-15cf9441a4d1" />
 
